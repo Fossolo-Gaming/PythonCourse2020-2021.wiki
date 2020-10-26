@@ -2,3 +2,11 @@
 
 Benvenuto, in questa wiki appunteremo le nozioni e i link ai semplici programmi in Python che mostreremo e svilupperemo insieme per il corso di Python online che Fossolo-Gaming organizza per l'anno 2020-2021.
 
+## Materiale delle lezioni
+### Lezione 1
+TO DO
+### Lezione 2
+TO DO
+
+## Esercizi
+1. [Esercizi Base](https://github.com/Fossolo-Gaming/PythonCourse2020-2021/wiki/Esempi-Base)
