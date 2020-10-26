@@ -4,9 +4,9 @@ Benvenuto, in questa wiki appunteremo le nozioni e i link ai semplici programmi 
 
 ## Materiale delle lezioni
 ### Lezione 1
-_TO DO_
+* 
 ### Lezione 2
-_TO DO_
+* [Introduzione a Turtle](https://github.com/Fossolo-Gaming/PythonCourse2020-2021/wiki/Lezione-2:-Introduzione-a-Turtle): Impariamo a disegnare con Python Turtle
 
 ## Esercizi
 * [Esercizi Base](https://github.com/Fossolo-Gaming/PythonCourse2020-2021/wiki/Esempi-Base): nove semplici esercizi che utilizzano le istruzioni di base
