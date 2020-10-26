@@ -4,7 +4,8 @@ Benvenuto, in questa wiki appunteremo le nozioni e i link ai semplici programmi 
 
 ## Materiale delle lezioni
 ### Lezione 1
-* 
+* [Il nostro primo programma in Python](https://github.com/Fossolo-Gaming/PythonCourse2020-2021/wiki/Lezione-1:-Il-nostro-primo-programma-in-Python): le prime informazioni per cominciare a muovere i primi passi in Python
+
 ### Lezione 2
 * [Introduzione a Turtle](https://github.com/Fossolo-Gaming/PythonCourse2020-2021/wiki/Lezione-2:-Introduzione-a-Turtle): Impariamo a disegnare con Python Turtle
 
