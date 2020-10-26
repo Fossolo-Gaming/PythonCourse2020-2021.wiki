@@ -12,6 +12,6 @@ TO DO
 1. [Esercizi Base](https://github.com/Fossolo-Gaming/PythonCourse2020-2021/wiki/Esempi-Base)
 
 ## Progetti
-1. Videogioco Asteroid sviluppato con PyGame (progetto del corso 2019-2020)
+1. [AsteroidsPyGame](https://github.com/Fossolo-Gaming/AsteroidsPyGame): Videogioco Asteroid sviluppato con PyGame (progetto del corso 2019-2020)
 
-[AsteroidsPyGame](https://github.com/Fossolo-Gaming/AsteroidsPyGame)
+
