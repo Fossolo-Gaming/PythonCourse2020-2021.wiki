@@ -16,4 +16,6 @@ Benvenuto, in questa wiki appunteremo le nozioni e i link ai semplici programmi 
 ## Progetti
 * [AsteroidsPyGame](https://github.com/Fossolo-Gaming/AsteroidsPyGame): Videogioco Asteroids sviluppato con PyGame (progetto del corso 2019-2020)
 
-
+## Contatti
+Sei interessato a partecipare ai nostri corsi?
+Inviaci una mail all'indirizzo: fossolo.gaming@gmail.com
