@@ -4,9 +4,9 @@ Benvenuto, in questa wiki appunteremo le nozioni e i link ai semplici programmi 
 
 ## Materiale delle lezioni
 ### Lezione 1
-TO DO
+_TO DO_
 ### Lezione 2
-TO DO
+_TO DO_
 
 ## Esercizi
 * [Esercizi Base](https://github.com/Fossolo-Gaming/PythonCourse2020-2021/wiki/Esempi-Base): nove semplici esercizi che utilizzano le istruzioni di base
