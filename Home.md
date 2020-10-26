@@ -10,6 +10,7 @@ _TO DO_
 
 ## Esercizi
 * [Esercizi Base](https://github.com/Fossolo-Gaming/PythonCourse2020-2021/wiki/Esempi-Base): nove semplici esercizi che utilizzano le istruzioni di base
+* [Video Tutorial Base](https://www.youtube.com/playlist?list=PLvxODTvmHHdq4DGxoHH4Nf-5-CjjVnQR0): alcuni tutorial che mostrano dei semplici programmi in Python dal nostro canale YouTube
 
 ## Progetti
 * [AsteroidsPyGame](https://github.com/Fossolo-Gaming/AsteroidsPyGame): Videogioco Asteroids sviluppato con PyGame (progetto del corso 2019-2020)
