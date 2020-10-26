@@ -18,4 +18,5 @@ Benvenuto, in questa wiki appunteremo le nozioni e i link ai semplici programmi 
 
 ## Contatti
 Sei interessato a partecipare ai nostri corsi?
+
 Inviaci una mail all'indirizzo: fossolo.gaming@gmail.com
