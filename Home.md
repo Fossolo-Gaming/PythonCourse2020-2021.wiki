@@ -11,6 +11,9 @@ Benvenuto, in questa wiki appunteremo le nozioni e i link ai semplici programmi 
 ### Lezione 2
 * [Introduzione a Turtle](https://github.com/Fossolo-Gaming/PythonCourse2020-2021/wiki/Lezione-2:-Introduzione-a-Turtle): Impariamo a disegnare con Python Turtle
 
+### Lezione 3
+* [Introduzione alle Liste con Turtle](https://github.com/Fossolo-Gaming/PythonCourse2020-2021/wiki/Lezione-2:-Introduzione-a-Turtle): creazione di uno Snake con Liste e Turtle
+
 ## Esercizi
 * [Esercizi Base](https://github.com/Fossolo-Gaming/PythonCourse2020-2021/wiki/Esempi-Base): nove semplici esercizi che utilizzano le istruzioni di base
 * [Video Tutorial Base](https://www.youtube.com/playlist?list=PLvxODTvmHHdq4DGxoHH4Nf-5-CjjVnQR0): alcuni tutorial che mostrano dei semplici programmi in Python dal nostro canale YouTube
